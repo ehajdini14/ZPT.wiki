@@ -1,6 +1,7 @@
 **Welcome to the jobify.al wiki!**
 
 _29/03/2017_  
+
 The proposed topics for project were:
 - Building reservation system for bus ticket
 - Building canteen/restaurant automation system
