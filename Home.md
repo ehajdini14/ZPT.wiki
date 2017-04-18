@@ -1,4 +1,4 @@
-**Welcome to the jobify.al wiki!**
+**Welcome to the ZPT wiki!**
 
 **_04/04/2017_**
 
