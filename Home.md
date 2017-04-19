@@ -1,4 +1,27 @@
 **Welcome to the ZPT wiki!**
+ 
+**_15/04/2017_**  
+
+We had a long meeting, in order to finalize the structure our software consists of.  
+Egla represented the information gathered to other members.  
+We added new requirements specification to our documentation.  
+Each team member was assigned the following task:  
+* Anisa, creating use cases.  
+* Egla, creating activity diagrams.  
+* Boris, creating the DB schema representation.   
+
+**_13/04/2017_**  
+
+Egla met with a representative of the Institution of Interest (Zyra e Punesimit , Tirane).  
+The whole organizational schema of the institution ZPT was discussed in details , and gave us new insights.  
+
+**_10/04/2017_**
+
+Research about Requirement Specification. Gathering information regarding our software  
+Anisa + Egla , were responsible for functional and domain requirements.  
+Enes was responsible for product requirements.  
+Boris was responsible for external requirements.  
+Bilal was responsible for organisational requirements.  
 
 **_04/04/2017_**
 
