@@ -1,6 +1,11 @@
 **Welcome to the ZPT wiki!**
 
-**_08/05/2017_ - _13/05/2017_**
+**_18/05/2017_**  
+After receiving the feedback from our professor, for Requirements Specification, the right corrections were made.  
+* Egla did some improvements in the explanation of User Scenarios.  
+* Anisa modified the design of User Stories.
+
+**_08/05/2017_ - _13/05/2017_**  
 Midterms week, No group work  
 
 **_29/04/2017_**  
