@@ -1,10 +1,14 @@
 **Welcome to the ZPT wiki!**
 
+**_23/04/2017_**  
+Because of Project changes, Egla + Anisa collaborated in the expansion of document requirements and in completion of missing information.   
+Anisa dealt with functional requirement.  
+Egla completed product context.  
 
 **_19/04/2017_**  
 Diagrams were discussed between members  
 Egla- explained in details the structure of the project.  
-She proposed different situation and made clear the position of each staff members. 
+She proposed different cases and made clear the position of each staff members in those situations.   
  
 **_15/04/2017_**  
 
