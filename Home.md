@@ -10,10 +10,13 @@
 * Boris completed Deployment Diagram.  
 
 **_01/06/2017_**  
-* Egla completed required PHP classes for training , vacancies , jobseekers, assistance. She implemented CRUD methods and other required functionalities. 
+* Egla completed required PHP classes for training , vacancies , jobseekers, assistance. She implemented CRUD methods and other required functionalities.
+* Anisa completed required PHP classes for jobseekers and businesses 
 
 **_29/05/2017_** 
 * Egla created DB tables for trainings, vacancies, assistance, staff_members, salaries, mediation obeying the relationships between tables. 
+* Anisa created DB tables for businesses and business_workers
+* Boris created DB tables for jobseekers
 
 **_26/05/2017_**  
 * Egla started with building of Staff Management System, by completing the creation of staff_members PHP class. She wrote required methods, validation classes, CRUD interface and DB_connection_establish class.
