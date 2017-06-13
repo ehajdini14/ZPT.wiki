@@ -1,4 +1,10 @@
 **Welcome to the ZPT wiki!**
+
+
+**_19/04/2017_**  
+Diagrams were discussed between members 
+Egla- explained in details the structure of the project. 
+She proposed different situation and made clear the position of each staff members. 
  
 **_15/04/2017_**  
 
