@@ -9,9 +9,9 @@ After receiving the feedback from our professor, for Requirements Specification,
 Midterms week, No group work  
 
 **_29/04/2017_**  
-Discussion on User Scenarios, use cases  
+Discussion on User Scenarios, Use Cases  
 * Egla completed User Scenarios.  
-* Anisa
+* Anisa completed Use Cases
 * Boris 
 
 **_23/04/2017_**  
