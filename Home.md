@@ -1,5 +1,14 @@
 **Welcome to the ZPT wiki!**
 
+**_12/06/2017_**  
+* Anisa+Boris prepared Implementation Technology Section
+* Boris did Project Planning, Task Network and Gantt Chart
+
+**_11/06/2017_**  
+* Egla completed Class Diagrams, ER Diagram, Component Diagram and contributed in overall documentation.  
+* Anisa completed Object Diagram, State Diagram, Data Flow Diagram.  
+* Boris completed Deployment Diagram.  
+
 **_01/06/2017_**  
 * Egla completed required PHP classes for training , vacancies , jobseekers, assistance. She implemented CRUD methods and other required functionalities. 
 
