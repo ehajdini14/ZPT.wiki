@@ -1,13 +1,20 @@
 **Welcome to the ZPT wiki!**
 
+**_29/04/2017_**  
+Discussion on user Scenarios, use cases  
+* Egla completed Scenarios.  
+* Anisa
+* Boris 
+
 **_23/04/2017_**  
 Because of Project changes, Egla + Anisa collaborated in the expansion of document requirements and in completion of missing information.   
-Anisa dealt with functional requirement.  
-Egla completed product context.  
+* Anisa dealt with functional requirement.  
+* Egla completed product context.  
+* Boris  
 
 **_19/04/2017_**  
 Diagrams were discussed between members  
-Egla- explained in details the structure of the project.  
+* Egla- explained in details the structure of the project.  
 She proposed different cases and made clear the position of each staff members in those situations.   
  
 **_15/04/2017_**  
@@ -22,25 +29,25 @@ Each team member was assigned the following task:
 
 **_13/04/2017_**  
 
-Egla met with a representative of the Institution of Interest (Zyra e Punesimit , Tirane).  
+*Egla met with a representative of the Institution of Interest (Zyra e Punesimit , Tirane).  
 The whole organizational schema of the institution ZPT was discussed in details , and gave us new insights.  
 
 **_10/04/2017_**
 
 Research about Requirement Specification. Gathering information regarding our software  
-Anisa + Egla , were responsible for functional and domain requirements.  
-Enes was responsible for product requirements.  
-Boris was responsible for external requirements.  
-Bilal was responsible for organisational requirements.  
+* Anisa + Egla , were responsible for functional and domain requirements.  
+* Enes was responsible for product requirements.  
+* Boris was responsible for external requirements.  
+* Bilal was responsible for organisational requirements.  
 
 **_04/04/2017_**
 
 Research about technologies we considered for working on our software.  
 Each of us brought advantages and disadvantages of the following technologies.  
-Anisa – Android  
-Boris - Symphony (PHP framework)  
-Ahmet Enes – Laravel (PHP framework)  
-Bilal - Django
+* Anisa – Android  
+* Boris - Symphony (PHP framework)  
+* Ahmet Enes – Laravel (PHP framework)  
+* Bilal - Django
 
 **_29/03/2017_**  
 
