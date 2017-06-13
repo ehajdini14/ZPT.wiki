@@ -1,8 +1,10 @@
 **Welcome to the ZPT wiki!**
 
-**_29/05/2017_**  
+**_01/06/2017_**  
 * Egla completed required PHP classes for training , vacancies , jobseekers, assistance. She implemented CRUD methods and other required functionalities. 
 
+**_29/05/2017_** 
+* Egla created DB tables for trainings, vacancies, assistance, staff_members, salaries, mediation obeying the relationships between tables. 
 
 **_26/05/2017_**  
 * Egla started with building of Staff Management System, by completing the creation of staff_members PHP class. She wrote required methods, validation classes, CRUD interface and DB_connection_establish class.
