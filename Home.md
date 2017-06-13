@@ -29,7 +29,7 @@ Each team member was assigned the following task:
 
 **_13/04/2017_**  
 
-* Egla met with a representative of the Institution of Interest .  
+* Egla met with a representative of the Institution of Interest ([Sherbimi Kombetar i Punesimit](www.shkp.gov.al)) .  
 The whole organizational schema of the institution ZPT was discussed in details , and gave us new insights.  
 
 **_10/04/2017_**
