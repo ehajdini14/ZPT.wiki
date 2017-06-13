@@ -1,8 +1,8 @@
 **Welcome to the ZPT wiki!**
 
 **_29/04/2017_**  
-Discussion on user Scenarios, use cases  
-* Egla completed Scenarios.  
+Discussion on User Scenarios, use cases  
+* Egla completed User Scenarios.  
 * Anisa
 * Boris 
 
@@ -29,7 +29,7 @@ Each team member was assigned the following task:
 
 **_13/04/2017_**  
 
-*Egla met with a representative of the Institution of Interest (Zyra e Punesimit , Tirane).  
+* Egla met with a representative of the Institution of Interest .  
 The whole organizational schema of the institution ZPT was discussed in details , and gave us new insights.  
 
 **_10/04/2017_**
