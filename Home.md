@@ -1,5 +1,8 @@
 **Welcome to the ZPT wiki!**
 
+**_08/05/2017_ - _13/05/2017_**
+Midterms week, No group work  
+
 **_29/04/2017_**  
 Discussion on User Scenarios, use cases  
 * Egla completed User Scenarios.  
