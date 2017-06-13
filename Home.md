@@ -3,7 +3,7 @@
 **_18/05/2017_**  
 After receiving the feedback from our professor, for Requirements Specification, the right corrections were made.  
 * Egla did some improvements in the explanation of User Scenarios.  
-* Anisa modified the design of User Stories.
+* Anisa modified the design of User Stories and added some Functional Requirements.
 
 **_08/05/2017_ - _13/05/2017_**  
 Midterms week, No group work  
